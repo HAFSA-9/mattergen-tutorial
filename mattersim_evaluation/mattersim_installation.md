@@ -166,17 +166,6 @@ logger.info(f"Stress[0][0] (GPa)   = {si.get_stress(voigt=False)[0][0] / GPa}")
 
 ---
 
-## Common Issues
-
-| Error | Fix |
-|---|---|
-| `CUDA not available` | Make sure you are on a GPU node (`salloc` with `--gres`) |
-| `csv-to-dataset: command not found` | This is a MatterGen tool — install MatterGen separately |
-| `FutureWarning: torch.jit.script` | Just a warning, not an error — safe to ignore |
-| `Batch job submission failed` | Specify GPU type e.g. `--gres=gpu:a100:1` |
-
----
-
 ## References
 
 - [MatterSim GitHub](https://github.com/microsoft/mattersim)
