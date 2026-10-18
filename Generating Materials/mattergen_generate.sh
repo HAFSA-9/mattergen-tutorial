@@ -1,5 +1,3 @@
-#!/bin/bash
-
 # Generation of materials (MatterGen)
 # --> I used the Multiple property-conditioned generation model to generate 50 structures.
 
