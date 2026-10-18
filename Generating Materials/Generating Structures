@@ -1,1 +1,17 @@
+Generation of materials (Mattergen) 
+--> I used the Multiple property-conditioned generation model to generate the 50 structures. 
+Commands: 
+export MODEL_NAME=chemical_system_energy_above_hull
+export RESULTS_PATH="results/$MODEL_NAME/" (set the name of folder)
+mattergen-generate $RESULTS_PATH --pretrained-name=$MODEL_NAME --batch_size=16 
+--properties_to_condition_on="{'energy_above_hull': 0.05, 'chemical_system': 'Li-O'}" --diffusion_guidance_factor=2.0 
+
+The number of materials you can set by using the batch_size 
+ --diffusion_guidance_factor=2.0  (the value 2 is good) 
+
+Out put 
+•	generated_crystals_cif.zip: a ZIP file containing a single .cif file per generated structure.
+•	generated_crystals.extxyz, a single file containing the individual generated structures as frames.
+•	If --record-trajectories == True (default): generated_trajectories.zip: a ZIP file containing a .extxyz file per generated structure, which contains 
+the full denoising trajectory for each individual structure.
 
