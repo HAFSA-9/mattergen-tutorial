@@ -10,7 +10,7 @@ mattergen-generate $RESULTS_PATH \
     --pretrained-name=$MODEL_NAME \
     --batch_size=50 \
     --num_batches=1 \
-    --properties_to_condition_on="{'energy_above_hull': 0.05, 'chemical_system': 'Li-F'}" \
+    --properties_to_condition_on="{'energy_above_hull': 0.02, 'chemical_system': 'Li-F'}" \
     --diffusion_guidance_factor=2.0
 # energy_above_hull is the stability scale (set this parameter carefully).
 # Total structures = batch_size x num_batches = 50 x 1 = 50
