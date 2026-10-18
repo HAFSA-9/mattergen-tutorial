@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       LiF2LiF2
+_chemical_formula_sum              "Li2 F4"
+_cell_length_a       3.3522721497783516
+_cell_length_b       4.447041208132339
+_cell_length_c       4.430723190307617
+_cell_angle_alpha    89.93306665063561
+_cell_angle_beta     89.98492144623488
+_cell_angle_gamma    89.9980763910228
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Li  Li1       1.0  0.31656405329704285  0.5606206059455872  0.3095420002937317  1.0000
+  F   F1        1.0  0.3170311152935028  0.21677854657173157  0.6506083607673645  1.0000
+  F   F2        1.0  0.8164174556732178  0.4041524827480316  0.15072308480739594  1.0000
+  Li  Li2       1.0  0.8164551258087158  0.06087329983711243  0.8091856837272644  1.0000
+  F   F3        1.0  0.31621673703193665  0.9042028784751892  0.9675645232200623  1.0000
+  F   F4        1.0  0.8163836598396301  0.7167903780937195  0.4682115614414215  1.0000
