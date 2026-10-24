@@ -3,49 +3,57 @@
 ## Background
 
 Before using Mattergen, it helps to get some idea of how generative AI
-diffusion models work. You can read this review — it is very helpful.
+diffusion models work. You can read this
+[review](https://drive.google.com/file/d/1SItceDVEOP13lHqNqL45Wv4o3GuHMriu/view?usp=sharing)
+— it is very helpful.
 
-After that, you can see how the Mattergen model works. This model is
-basically trained on DFT-based datasets such as Materials Project and
-Alexandria.
-
-Here is the GitHub repository.
+After that, you can look at how the Mattergen model works. This
+[paper](https://www.nature.com/articles/s41586-025-08628-5) is helpful
+for understanding the workflow, findings, and limitations of the model.
+Mattergen is trained on DFT-based datasets such as
+[Materials Project](https://materialsproject.org/) and
+[Alexandria](https://alexandria.icams.rub.de/).
 
 ## Installation
 
 ### Mattergen
 
-I loaded the model on GPU and used it — it works well on GPU.
+Install the model exactly as described on the
+[GitHub page](https://github.com/microsoft/mattergen).
 
-There is also a method to use it on CPU, as explained here.
+### MatterSim (for evaluation)
 
-Otherwise, install the model exactly as described on the GitHub page.
-
-After that, install MatterSim for evaluation. However, if you want to
-use the default MatterSim version, you do not need to install it — by
-default this model is used: MatterSim-v1-1M.
+Install MatterSim if you want to use **MatterSim-v1-5M** or a newer
+version. If you are fine with the default, you do not need to install
+anything — Mattergen uses **MatterSim-v1-1M** automatically.
 
 ## Structure Generation
 
-You can generate structures using the unconditional and conditional
-base model with these commands: (check mattergen_generate.sh)
+Generate structures using the unconditional or conditional base model:
 
+```bash
+# See mattergen_generate.sh for the full commands
+```
 
 ## Evaluation
 
-You can evaluate like this:
+Evaluate the generated structures:
 
-(check materials evaluation.sh)
+```bash
+# See materials_evaluation.sh for the full commands
+```
 
-After evaluation by the Mattersim default model, you will get the results (metrics.json). 
+After evaluation, results are saved to `metrics.json`.
+
+The key metric is **SUN = Stability + Uniqueness + Novelty**.
 
 ## Tips
 
-**Hint:** Vary `diffusion_guidance_factor=2.0` and you will see
-surprising results.
+> **Hint:** Try varying `diffusion_guidance_factor` (e.g. `2.0`) — the
+> effect on output quality and diversity can be surprising.
 
-My recommendation is to generate thousands of materials at one time
-(also discussed in supporting PDF, section D.10.3). The authors also
-generate 32,768 structures and after filtering you get a few
-structures. But first try with a small number of structure generations,
-then increase the number gradually.
+- The authors generate **32,768 structures** in a single run and filter
+  down to a small set of promising candidates (see supporting PDF,
+  **section D.10.3**).
+- **Start small** — generate a few hundred structures first to validate
+  your setup, then scale up to thousands for meaningful results.
