@@ -4,8 +4,7 @@
 
 Before using Mattergen, it helps to get some idea of how generative AI
 diffusion models work. You can read this
-[review](https://drive.google.com/file/d/1SItceDVEOP13lHqNqL45Wv4o3GuHMriu/view?usp=sharing)
-— it is very helpful.
+[review](https://drive.google.com/file/d/1SItceDVEOP13lHqNqL45Wv4o3GuHMriu/view?usp=sharing), it is very helpful.
 
 After that, you can look at how the Mattergen model works. This
 [paper](https://www.nature.com/articles/s41586-025-08628-5) is helpful
