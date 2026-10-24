@@ -37,9 +37,7 @@ You can evaluate like this:
 
 (check materials evaluation.sh)
 
-You will then get the following metrics:
-
-**SUN = Stability + Uniqueness + Novelty**
+After evaluation by the Mattersim default model, you will get the results (metrics.json). 
 
 ## Tips
 
