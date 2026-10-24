@@ -28,15 +28,14 @@ default this model is used: MatterSim-v1-1M.
 ## Structure Generation
 
 You can generate structures using the unconditional and conditional
-base model with these commands:
+base model with these commands: (check mattergen_generate.sh)
 
-(structure generation commands here)
 
 ## Evaluation
 
 You can evaluate like this:
 
-(evaluation commands here)
+(check materials evaluation.sh)
 
 You will then get the following metrics:
 
