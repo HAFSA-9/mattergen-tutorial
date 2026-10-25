@@ -1,4 +1,29 @@
-# Once you have generated a list of structures contained in $RESULTS_PATH (either using MatterGen or another method), you can relax the structures using the default MatterSim
-# machine learning force field (see repository) and compute novelty, uniqueness, stability (using energy estimated by MatterSim), and other metrics via the following command:
-export RESULTS_PATH=/home/hraza71/scratch/mattergen/results/LiF_ds # (set the path of result’s folder)
-mattergen-evaluate --structures_path=$RESULTS_PATH --relax=True --structure_matcher='disordered' --save_as="$RESULTS_PATH/metrics.json"
+#structure evaluation
+export RESULTS_PATH="/home/hraza71/scratch/mattergen/results/test7/"
+
+mattergen-evaluate \
+  --structures_path=/home/hraza71/scratch/mattergen/results/test7/generated_crystals.extxyz \
+  --relax=True \
+  --structure_matcher='disordered' \
+  --save_as="/home/hraza71/scratch/mattergen/results/test7/metrics.json" \
+  --energy_correction_scheme="TRI2024"
+
+
+  # relaxed structures in etxyz format 
+  mattergen-evaluate \
+  --structures_path=/home/hraza71/scratch/mattergen/results/test7/generated_crystals.extxyz \
+  --relax=True \
+  --structure_matcher='disordered' \
+  --save_as=/home/hraza71/scratch/mattergen/results/test7/metrics_mattersim.json \
+  --structures_output_path=/home/hraza71/scratch/mattergen/results/test7/relaxed_structures_mattersim.extxyz \
+  --energy_correction_scheme="TRI2024"
+
+  # detailed structures 
+  mattergen-evaluate \
+  --structures_path=/home/hraza71/scratch/mattergen/results/test7/generated_crystals.extxyz \
+  --relax=True \
+  --structure_matcher='disordered' \
+  --save_as=/home/hraza71/scratch/mattergen/results/test7/metrics_detailed.json \
+  --save_detailed_as=/home/hraza71/scratch/mattergen/results/test7/detailed_metrics_full.json \
+  --structures_output_path=/home/hraza71/scratch/mattergen/results/test7/relaxed_structures_full.extxyz \
+  --energy_correction_scheme="TRI2024"
