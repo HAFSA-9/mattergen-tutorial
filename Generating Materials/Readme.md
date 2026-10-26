@@ -1,8 +1,8 @@
-# Mattergen GPU Experiments
+# Mattergen 
 
 ## Background
 
-Before using Mattergen, it helps to get some idea of how generative AI
+Before using Mattergen, it helps to get an idea of how generative AI
 diffusion models work. You can read this
 [review](https://drive.google.com/file/d/1SItceDVEOP13lHqNqL45Wv4o3GuHMriu/view?usp=sharing), it is very helpful.
 
