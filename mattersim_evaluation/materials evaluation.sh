@@ -30,3 +30,6 @@ mattergen-evaluate \
   --save_detailed_as=$RESULTS_PATH/detailed_metrics_full.json \
   --structures_output_path=$RESULTS_PATH/relaxed_structures_full.extxyz \
   --energy_correction_scheme="TRI2024"
+
+ # I just uploaded metrics.json to this repository.
+# If you need other files (detailed_metrics_full.json, relaxed_structures_mattersim.extxyz), email me at hafsaraza2002@gmail.com.
