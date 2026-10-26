@@ -22,8 +22,8 @@ mattergen-generate $RESULTS_PATH \
 #   Reference: https://sander.ai/2022/05/26/guidance.html
 
 # Output:
-#   generated_crystals_cif.zip    : a ZIP file containing a single .cif file per generated structure
-#   generated_crystals.extxyz     : a single file containing the individual generated structures as frames
-#   generated_trajectories.zip    : a ZIP file containing a .extxyz file per generated structure,
+#   generated_crystals_cif.zip   : a ZIP file containing a single .cif file per generated structure (CIF files are in Materials CIFs)
+#   generated_crystals.extxyz    : a single file containing the individual generated structures as frames
+#   generated_trajectories.zip   : a ZIP file containing a .extxyz file per generated structure,
 #                                    which contains the full denoising trajectory for each structure
 #                                    (if --record-trajectories == True, which is the default)
